@@ -1,6 +1,6 @@
 # WEB103 Project 2 - *Salatir Destinations with PostgreSQL DB*
 
-Submitted by: **Salah Mohamede**
+Submitted by: **Salah Mohamed**
 
 About this web app: **A new and improved dynamic destination webpage with it's own connected database powered by PostgreSQL**
 
